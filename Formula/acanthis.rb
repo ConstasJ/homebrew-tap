@@ -1,26 +1,26 @@
 class Acanthis < Formula
   desc "Dual-mode EPUB 3.0 export CLI for Acanthis"
   homepage "https://github.com/ConstasJ/Acanthis"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.3.1/acanthis-v0.3.1-darwin-arm64.tar.gz"
-      sha256 "f3452fcc1879af29b53d5d881ba1b037fa47d95435bf598b605eca184cb3b52c"
+      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.4.0/acanthis-v0.4.0-darwin-arm64.tar.gz"
+      sha256 "e23e7bde8a378c7ee44efd908e2a1f46b63045d6bd954c9d94b66bf68bd0efd6"
     elsif Hardware::CPU.intel?
-      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.3.1/acanthis-v0.3.1-darwin-x64.tar.gz"
-      sha256 "8aead57392a082fe20ee3584bc4e29901942e7bfb5d5451d9332733a5d55e606"
+      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.4.0/acanthis-v0.4.0-darwin-x64.tar.gz"
+      sha256 "e81a116aff4cbfb6e23d22014da7af1517d301a983fea2d5214f1a8837ca652d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.3.1/acanthis-v0.3.1-linux-arm64.tar.gz"
-      sha256 "fc4e243fc5985ee2cd7e87611324a4d3cff821ac2f5f21ca3692bb03c89159aa"
+      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.4.0/acanthis-v0.4.0-linux-arm64.tar.gz"
+      sha256 "5cb79eaeff7cd17428888d39bcd6c35d8dfbdb4dcc85bd5a6e51d3f546b49217"
     elsif Hardware::CPU.intel?
-      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.3.1/acanthis-v0.3.1-linux-x64.tar.gz"
-      sha256 "5059bf1697e00ad200f4de7d983440b1c06558e8efc481113f2411ad6dea6ab8"
+      url "https://github.com/ConstasJ/Acanthis/releases/download/%40acanthis-dec%2Fcli%400.4.0/acanthis-v0.4.0-linux-x64.tar.gz"
+      sha256 "68eb0edab04f0172548135446a5ed4c80adcbf7b4f83b9cbbd74fc345625c588"
     end
   end
 
